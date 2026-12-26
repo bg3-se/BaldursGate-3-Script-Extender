@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(bg3se_order_check VERSION 33.0.0 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(bg3se_order_check src/main.cpp src/manifest.cpp)
+target_include_directories(bg3se_order_check PRIVATE include)
